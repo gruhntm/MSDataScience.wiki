@@ -1,4 +1,6 @@
-Welcome to the DataScienceHowTo wiki!
+Welcome to the MSDataScience wiki!
+
+**COSC 6315 - Data Science using Machine Learning**
 
 [Building A Logistic Regression in Python, Step by Step](https://towardsdatascience.com/building-a-logistic-regression-in-python-step-by-step-becd4d56c9c8)
 
